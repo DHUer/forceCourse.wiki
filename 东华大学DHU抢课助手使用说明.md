@@ -2,7 +2,7 @@
 
 ## 下载链接
 >[东华大学DHU抢课](https://github.com/DHUer/forceCourse/releases)
-
+**选哪个forceCourse.zip(39MB)**
 ## 压缩包说明
 压缩包内有三个文件，一个是exe文件，还有一个是图片文件和txt文件。下载完成后解压缩，每一个文件都是有用的，不要自己删除。
 
