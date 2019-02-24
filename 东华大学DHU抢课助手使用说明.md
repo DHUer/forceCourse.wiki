@@ -1,3 +1,5 @@
+## 学校好像加了一个验证码，之前的不能用了诶
+
 ## 下载链接
 >[东华大学DHU抢课](https://github.com/DHUer/forceCourse/releases)
 
